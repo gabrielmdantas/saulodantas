@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saulo Dantas, vereador de Cabedelo</title>
+  <meta name="description" content="Leis aprovadas, requerimentos, o Saulo no Seu Bairro e como falar com o gabinete do vereador Saulo Dantas, de Cabedelo (PB).">
+  <meta name="theme-color" content="#0A1672">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Saulo Dantas, vereador de Cabedelo">
+  <meta property="og:description" content="Escuto nos bairros, levo as demandas à Câmara e acompanho cada encaminhamento até a resposta.">
+  <meta property="og:image" content="img/compartilhar.jpg">
+  <link rel="icon" type="image/png" href="img/icone.png">
+  <link rel="apple-touch-icon" href="img/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="wrap topo__linha">
+      <a href="#inicio" class="marca" aria-label="Vereador Saulo Dantas, voltar ao início">
+        <img src="img/logo-branca.png" alt="Vereador Saulo Dantas" width="640" height="323">
+      </a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Seções do site">
+        <a href="#conheca">Quem é Saulo</a>
+        <a href="#saude">Saúde</a>
+        <a href="#leis">Leis</a>
+        <a href="#requerimentos">Requerimentos</a>
+        <a href="#no-bairro">No seu bairro</a>
+        <a href="#cartilhas" data-se-cartilhas hidden>Cartilhas</a>
+        <a href="#contato" class="botao botao--laranja menu__acao">Enviar demanda</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 1. Abertura -->
+    <section class="hero" id="inicio">
+      <figure class="hero__foto">
+        <img src="img/saulo-camara.jpg" alt="Saulo Dantas sentado em sua bancada no plenário, de terno azul, sorrindo" width="994" height="1500" fetchpriority="high">
+      </figure>
+      <div class="wrap hero__conteudo">
+        <div class="hero__texto">
+          <p class="hero__quem">Saulo Dantas <span>Vereador de Cabedelo, <span data-campo="partido"></span></span></p>
+          <h1><span>Perto de você.</span> <span>Por toda Cabedelo.</span></h1>
+          <p class="hero__frase" data-campo="frase"></p>
+          <p class="hero__fato" id="hero-fato"></p>
+          <div class="hero__acoes">
+            <a class="botao botao--laranja" href="#contato">Enviar uma demanda</a>
+            <a class="botao botao--branco" href="#leis">Ver as leis aprovadas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1b. Provas -->
+    <section class="provas" aria-label="O mandato em números">
+      <div class="wrap">
+        <ul class="provas__lista" id="provas"></ul>
+        <p class="provas__nota" id="provas-nota"></p>
+      </div>
+    </section>
+
+    <!-- 2. Quem sou eu -->
+    <section class="conheca" id="conheca">
+      <figure class="conheca__foto" aria-hidden="true">
+        <img src="img/saulo-comunidade.jpg" alt="" width="978" height="1300" loading="lazy">
+      </figure>
+      <div class="wrap conheca__grade">
+        <h2 class="conheca__titulo"><span>Quem é</span> Saulo Dantas?</h2>
+        <p class="conheca__chamada" data-campo="chamadaSobre"></p>
+        <div class="conheca__texto serifa" id="sobre-texto"></div>
+      </div>
+    </section>
+
+    <!-- 2b. Bandeiras -->
+    <section class="secao" id="bandeiras-secao">
+      <div class="wrap">
+        <h2 class="titulo-largo">As cinco bandeiras do mandato</h2>
+        <ul class="bandeiras" id="bandeiras"></ul>
+      </div>
+    </section>
+
+    <!-- 3. Como o mandato trabalha -->
+    <section class="secao" id="como-trabalha">
+      <div class="wrap">
+        <h2 class="titulo-largo">Como o mandato trabalha</h2>
+        <ol class="caminho">
+          <li class="caminho__passo">
+            <span class="caminho__num" aria-hidden="true">1</span>
+            <h3>Escutar</h3>
+            <p>O gabinete vai até as comunidades com o Saulo no Seu Bairro e recebe pedidos, reclamações e sugestões.</p>
+          </li>
+          <li class="caminho__passo">
+            <span class="caminho__num" aria-hidden="true">2</span>
+            <h3>Levar à Câmara</h3>
+            <p>A demanda vira requerimento, indicação ou projeto de lei, com número e registro público no sistema da Câmara.</p>
+          </li>
+          <li class="caminho__passo">
+            <span class="caminho__num" aria-hidden="true">3</span>
+            <h3>Acompanhar</h3>
+            <p>O mandato cobra a resposta do órgão responsável e mostra nesta página em que pé está cada pedido.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. Destaque: saúde -->
+    <section class="secao secao--pontos" id="saude">
+      <div class="wrap">
+        <div class="moldura destaque">
+          <div class="destaque__texto">
+            <p class="selo selo--azul">Pedido atendido</p>
+            <h2 class="titulo-condensado" id="saude-titulo"></h2>
+            <div class="serifa" id="saude-texto"></div>
+            <p class="destaque__proximo" id="saude-proximo"></p>
+          </div>
+          <ol class="linha" id="saude-etapas" aria-label="Etapas do pedido"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Leis -->
+    <section class="secao secao--pontos secao--sem-topo" id="leis">
+      <div class="wrap wrap--estreito">
+        <div class="painel">
+          <h2 class="titulo-largo titulo-largo--claro" id="leis-titulo"></h2>
+          <p class="painel__sub" id="leis-sub"></p>
+          <ul class="leis" id="lista-leis"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Requerimentos -->
+    <section class="secao" id="requerimentos">
+      <div class="wrap">
+        <h2 class="titulo-largo">Requerimentos e indicações</h2>
+        <p class="sub serifa">Uma seleção, entre mais de 100 pedidos enviados à Prefeitura desde 2025, dos que mais mexem com o dia a dia dos bairros. Cada um mostra a etapa em que está.</p>
+        <div class="ferramentas">
+          <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+          <label class="busca">
+            <span class="busca__rotulo">Buscar por bairro ou assunto</span>
+            <input type="search" id="busca" placeholder="Ex.: Intermares, UPA, IPTU">
+          </label>
+        </div>
+        <p class="contagem" id="contagem" aria-live="polite"></p>
+        <ul class="pedidos" id="lista-pedidos"></ul>
+        <p class="todos-sapl"><a class="botao botao--marinho" id="todos-sapl" href="#" target="_blank" rel="noopener" hidden>Ver todos os pedidos no SAPL</a></p>
+      </div>
+    </section>
+
+    <!-- 8. Saulo no Seu Bairro -->
+    <section class="secao secao--pontos" id="no-bairro">
+      <div class="wrap wrap--estreito">
+        <div class="moldura bairro">
+          <h2 class="titulo-largo">Saulo no Seu Bairro</h2>
+          <p class="bairro__lead serifa">O gabinete vai até você.</p>
+          <div class="bairro__numeros">
+            <p><strong id="bairro-num"></strong> <span id="bairro-num-rotulo"></span></p>
+            <p><strong id="bairro-locais-num"></strong> lugares visitados</p>
+            <p><strong>2023</strong> primeira Ouvidoria Popular</p>
+          </div>
+          <div class="galeria" aria-label="Fotos de edições do Saulo no Seu Bairro">
+            <figure class="galeria__item galeria__item--larga"><img src="img/bairro-equipe.jpg" alt="Equipe do Saulo no Seu Bairro reunida com Saulo Dantas em frente à tenda do gabinete, numa rua de terra do bairro" width="1320" height="850" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-abraco.jpg" alt="Saulo Dantas abraça uma moradora sorridente durante uma edição no bairro" width="758" height="1000" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-saude.jpg" alt="Saulo Dantas ao lado de um profissional de saúde com estetoscópio, os dois com a camisa do Saulo no Seu Bairro" width="806" height="1000" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-registro.jpg" alt="Equipe do gabinete registra as demandas dos moradores em computadores e celulares" width="1000" height="649" loading="lazy"></figure>
+          </div>
+          <div class="serifa bairro__texto" id="bairro-texto"></div>
+          <div class="bairro__colunas">
+            <div>
+              <h3>O que tem em cada edição</h3>
+              <ul class="lista-simples" id="bairro-servicos"></ul>
+            </div>
+            <div>
+              <h3>Onde já esteve</h3>
+              <ul class="lista-simples" id="bairro-locais"></ul>
+            </div>
+          </div>
+          <div id="bairro-agenda"></div>
+          <div class="bairro__rodape">
+            <a class="botao botao--marinho" href="#contato" data-assunto="Quero o Saulo no Seu Bairro no meu bairro">Pedir uma edição no meu bairro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8b. Cartilhas (aparece quando houver alguma em dados.js) -->
+    <section class="secao secao--gelo" id="cartilhas" hidden>
+      <div class="wrap">
+        <h2 class="titulo-largo">Cartilhas do mandato</h2>
+        <p class="sub serifa">Guias curtos e gratuitos para você conhecer seus direitos e saber onde buscar atendimento. É só baixar e compartilhar.</p>
+        <div class="filtros filtros--centro" id="filtros-cartilhas" role="group" aria-label="Filtrar cartilhas por tema"></div>
+        <ul class="cartilhas" id="lista-cartilhas"></ul>
+      </div>
+    </section>
+
+    <!-- 9. Outras frentes -->
+    <section class="secao" id="frentes">
+      <div class="wrap">
+        <h2 class="titulo-largo">Outras frentes de trabalho</h2>
+        <div class="frentes" id="lista-frentes"></div>
+      </div>
+    </section>
+
+    <!-- 10. Chamada final + contato -->
+    <section class="chamada" id="contato">
+      <figure class="chamada__foto" aria-hidden="true">
+        <img src="img/saulo-debate.jpg" alt="" width="732" height="1300" loading="lazy">
+      </figure>
+      <div class="wrap chamada__grade">
+        <div class="chamada__texto">
+          <h2>Seu bairro precisa de algo?</h2>
+          <p class="serifa">Conte o que está acontecendo e onde. O gabinete registra o pedido, encaminha ao órgão responsável e dá retorno.</p>
+        </div>
+        <form class="cartao-demanda" id="form-demanda" novalidate hidden>
+          <h3>Envie sua demanda</h3>
+          <p>A mensagem abre no WhatsApp do gabinete, já escrita.</p>
+          <label>Seu nome<input name="nome" autocomplete="name" required></label>
+          <label>Bairro<input name="bairro" required></label>
+          <label>O que precisa<textarea name="pedido" rows="3" required></textarea></label>
+          <p class="cartao-demanda__erro" id="form-erro" role="alert"></p>
+          <button class="botao botao--laranja" type="submit">Enviar pelo WhatsApp</button>
+        </form>
+        <div class="cartao-demanda" id="sem-whats" hidden>
+          <h3>Fale com o gabinete</h3>
+          <p>Use os canais abaixo ou a página oficial do vereador na Câmara Municipal de Cabedelo.</p>
+          <a class="botao botao--marinho" id="link-camara" href="#" target="_blank" rel="noopener">Abrir a página na Câmara</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__grade">
+      <div>
+        <img class="rodape__logo" src="img/logo-azul.png" alt="Vereador Saulo Dantas" width="640" height="323" loading="lazy">
+        <p>Vereador de Cabedelo pelo <span data-campo="partido"></span>. Mandato <span data-campo="mandato"></span>.</p>
+      </div>
+      <ul class="rodape__contatos" id="contato-lista"></ul>
+      <ul class="rodape__links">
+        <li><a href="#saude">Saúde em Intermares</a></li>
+        <li><a href="#leis">Leis aprovadas</a></li>
+        <li><a href="#requerimentos">Requerimentos</a></li>
+        <li><a href="#no-bairro">Saulo no Seu Bairro</a></li>
+        <li><a href="#frentes">Outras frentes</a></li>
+        <li data-se-cartilhas hidden><a href="#cartilhas">Cartilhas</a></li>
+      </ul>
+    </div>
+    <div class="wrap rodape__fim">
+      <p>Números de projetos e requerimentos conferidos no SAPL da Câmara Municipal de Cabedelo. Atualizado em <span id="atualizado"></span>.</p>
+    </div>
+  </footer>
+
+  <a class="barra-acao" href="#contato">Enviar uma demanda</a>
+
+  <noscript><p class="sem-js">Para ver as leis, requerimentos e contatos, ative o JavaScript do navegador.</p></noscript>
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
