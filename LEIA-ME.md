@@ -44,20 +44,32 @@ Aparece sozinho quando `contato.whatsapp` estiver preenchido. Ele monta a mensag
 - `etapa: 2`: aprovado na Câmara
 - `etapa: 3`: atendido
 
-## Como publicar de graça
+## Onde o site está publicado
 
-### Opção 1: Netlify Drop (a mais simples)
-1. Crie uma conta gratuita em netlify.com.
-2. Monte uma pasta só com: `index.html`, `estilo.css`, `script.js`, `dados.js` e as pastas `img` e `cartilhas`.
-3. Acesse app.netlify.com/drop e arraste essa pasta para a página.
-4. Em segundos o site fica no ar, num endereço como `saulodantas.netlify.app`. Dá para trocar o nome em *Site configuration > Change site name*.
-5. Para atualizar, entre no site no painel, vá em *Deploys* e arraste a pasta de novo.
+- **Endereço:** https://gabrielmdantas.github.io/saulodantas/
+- **Hospedagem:** GitHub Pages, gratuita, na conta `gabrielmdantas`.
+- **Repositório:** https://github.com/gabrielmdantas/saulodantas (cada alteração fica guardada no histórico).
 
-### Opção 2: GitHub Pages
-Gratuito e com histórico de cada alteração. Precisa de uma conta no GitHub e de um pouco mais de configuração. Eu posso fazer essa configuração para você.
+As pastas `Fotos de saulo` e `Referência` ficam só no computador. Elas estão no `.gitignore` e não vão para a internet.
 
-### Domínio próprio (opcional, pago)
-Um endereço como `saulodantas.com.br` custa cerca de R$ 40 por ano no registro.br. A hospedagem continua gratuita: basta apontar o domínio para a Netlify.
+## Como atualizar o site no ar
+
+Depois de editar o `dados.js` (ou qualquer outro arquivo), envie as mudanças. O site se atualiza sozinho em 1 ou 2 minutos.
+
+**Pelo Claude Code:** peça "publique as alterações do site".
+
+**Pelo terminal**, dentro da pasta do site:
+
+```
+git add -A
+git commit -m "Descreva aqui o que mudou"
+git push
+```
+
+**Pelo navegador:** abra o repositório no GitHub, clique no arquivo (ex.: `dados.js`), clique no lápis para editar e depois em *Commit changes*.
+
+## Domínio próprio (opcional, pago)
+Um endereço como `saulodantas.com.br` custa cerca de R$ 40 por ano no registro.br. A hospedagem continua gratuita: basta configurar o domínio em *Settings > Pages* do repositório e apontar o DNS para o GitHub.
 
 ## Observação
 Em ano eleitoral, a legislação impõe limites à divulgação de atos de mandato. Revise o conteúdo do site antes do período de campanha.
