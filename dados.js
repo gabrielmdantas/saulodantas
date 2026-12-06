@@ -47,7 +47,7 @@ const SITE = {
   // Use **texto** para deixar em negrito.
   chamadaSobre: "O vereador mais jovem eleito em Cabedelo em 2024. O mais atuante e produtivo de 2025.",
   sobre: [
-    "Resido em Cabedelo desde que nasci e hoje moro em Ponta de Campina. Comecei a empreender aos 18 anos. Sou advogado formado pela Universidade Federal da Paraíba (UFPB) e pós-graduado em Direito Ambiental pela Fundação Getúlio Vargas (FGV).",
+    "Saulo Dantas (Saulo Gabriel Monteiro Dantas) é vereador de Cabedelo (PB) pelo Solidariedade, no mandato 2025–2028. Resido em Cabedelo desde que nasci e hoje moro em Ponta de Campina. Comecei a empreender aos 18 anos. Sou advogado formado pela Universidade Federal da Paraíba (UFPB) e pós-graduado em Direito Ambiental pela Fundação Getúlio Vargas (FGV).",
     "Antes de chegar à Câmara, trabalhei na gestão municipal nas áreas de Cultura e Transporte. Nesse período, vi de perto como uma demanda que faz parte da rotina de um bairro pode demorar a chegar a quem tem condições de resolvê-la. Foi para encurtar essa distância que entrei na política. Em 2023, realizei a primeira **Ouvidoria Popular** no Mercado Público de Cabedelo. Já na Câmara, essa iniciativa se tornou o **Saulo no Seu Bairro**, que leva o gabinete às comunidades para ouvir os moradores, encaminhar pedidos e acompanhar as respostas.",
     "Em 2024, aos 25 anos, fui eleito o vereador mais jovem de Cabedelo. Em 2025, liderei a produção legislativa da Câmara, com **161 proposições**, entre projetos de lei e requerimentos, segundo o SAPL. Para mim, o trabalho continua depois que o pedido é protocolado. É preciso cobrar uma resposta e voltar ao morador para dizer o que avançou e o que ainda falta resolver."
   ],
