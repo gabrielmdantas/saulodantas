@@ -36,7 +36,7 @@ const SITE = {
     whatsapp: "5583993527602",
     email: "",
     instagram: "https://www.instagram.com/saulodantaspb",
-    facebook: "",
+    facebook: "https://www.facebook.com/saulodantaspb",
     youtube: "",
     endereco: "",    // Ex.: "Câmara Municipal de Cabedelo, gabinete 10"
     horario: "",     // Ex.: "Segunda a sexta, das 8h às 14h"
