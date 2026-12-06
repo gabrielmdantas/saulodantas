@@ -60,9 +60,11 @@
   $("#lista-leis").innerHTML = [...leis, ...tramitando, ...vetados].map((p) => {
     const vet = p.situacao === "vetado";
     const numero = vet ? "Vetado" : p.situacao === "tramitando" ? "Em tramitação" : p.lei;
-    let origem = p.numero;
-    if (p.situacao === "lei-veto-parcial") origem += ". Sancionada com veto parcial, mantido pela Câmara";
-    if (p.nota) origem += `. ${p.nota}`;
+    const partes = [];
+    if (p.numero) partes.push(p.numero);
+    if (p.situacao === "lei-veto-parcial") partes.push("Sancionada com veto parcial");
+    if (p.nota) partes.push(p.nota);
+    const origem = partes.join(". ");
     return `<li class="lei${vet ? " lei--vetado" : ""}">
       <span class="lei__numero">${esc(numero)}</span>
       <span class="lei__titulo">${esc(p.titulo)}</span>
