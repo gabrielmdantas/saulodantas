@@ -76,10 +76,10 @@
       </button>
       <nav class="menu" id="menu" aria-label="Seções do site">
         <a href="#conheca">Quem é Saulo</a>
+        <a href="#no-bairro">No seu bairro</a>
         <a href="#saude">Saúde</a>
         <a href="#leis">Leis</a>
         <a href="#requerimentos">Requerimentos</a>
-        <a href="#no-bairro">No seu bairro</a>
         <a href="#cartilhas" data-se-cartilhas hidden>Cartilhas</a>
         <a href="#contato" class="botao botao--laranja menu__acao">Enviar demanda</a>
       </nav>
@@ -163,6 +163,42 @@
       </div>
     </section>
 
+    <!-- 3b. Saulo no Seu Bairro -->
+    <section class="secao secao--pontos" id="no-bairro">
+      <div class="wrap wrap--estreito">
+        <div class="moldura bairro">
+          <h2 class="titulo-largo">Saulo no Seu Bairro</h2>
+          <p class="bairro__lead serifa">O gabinete vai até você.</p>
+          <div class="bairro__numeros">
+            <p><strong id="bairro-num"></strong> <span id="bairro-num-rotulo"></span></p>
+            <p><strong id="bairro-locais-num"></strong> lugares visitados</p>
+            <p><strong>2023</strong> primeira Ouvidoria Popular</p>
+          </div>
+          <div class="galeria" aria-label="Fotos de edições do Saulo no Seu Bairro">
+            <figure class="galeria__item galeria__item--larga"><img src="img/bairro-equipe.jpg" alt="Equipe do Saulo no Seu Bairro reunida com Saulo Dantas em frente à tenda do gabinete, numa rua de terra do bairro" width="1320" height="850" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-abraco.jpg" alt="Saulo Dantas abraça uma moradora sorridente durante uma edição no bairro" width="758" height="1000" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-saude.jpg" alt="Saulo Dantas ao lado de um profissional de saúde com estetoscópio, os dois com a camisa do Saulo no Seu Bairro" width="806" height="1000" loading="lazy"></figure>
+            <figure class="galeria__item"><img src="img/bairro-registro.jpg" alt="Equipe do gabinete registra as demandas dos moradores em computadores e celulares" width="1000" height="649" loading="lazy"></figure>
+          </div>
+          <div class="serifa bairro__texto" id="bairro-texto"></div>
+          <div class="bairro__colunas">
+            <div>
+              <h3>O que tem em cada edição</h3>
+              <ul class="lista-simples" id="bairro-servicos"></ul>
+            </div>
+            <div>
+              <h3>Onde já esteve</h3>
+              <ul class="lista-simples" id="bairro-locais"></ul>
+            </div>
+          </div>
+          <div id="bairro-agenda"></div>
+          <div class="bairro__rodape">
+            <a class="botao botao--marinho" href="#contato" data-assunto="Quero o Saulo no Seu Bairro no meu bairro">Pedir uma edição no meu bairro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3. Destaque: saúde -->
     <section class="secao secao--pontos" id="saude">
       <div class="wrap">
@@ -207,42 +243,6 @@
       </div>
     </section>
 
-    <!-- 8. Saulo no Seu Bairro -->
-    <section class="secao secao--pontos" id="no-bairro">
-      <div class="wrap wrap--estreito">
-        <div class="moldura bairro">
-          <h2 class="titulo-largo">Saulo no Seu Bairro</h2>
-          <p class="bairro__lead serifa">O gabinete vai até você.</p>
-          <div class="bairro__numeros">
-            <p><strong id="bairro-num"></strong> <span id="bairro-num-rotulo"></span></p>
-            <p><strong id="bairro-locais-num"></strong> lugares visitados</p>
-            <p><strong>2023</strong> primeira Ouvidoria Popular</p>
-          </div>
-          <div class="galeria" aria-label="Fotos de edições do Saulo no Seu Bairro">
-            <figure class="galeria__item galeria__item--larga"><img src="img/bairro-equipe.jpg" alt="Equipe do Saulo no Seu Bairro reunida com Saulo Dantas em frente à tenda do gabinete, numa rua de terra do bairro" width="1320" height="850" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-abraco.jpg" alt="Saulo Dantas abraça uma moradora sorridente durante uma edição no bairro" width="758" height="1000" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-saude.jpg" alt="Saulo Dantas ao lado de um profissional de saúde com estetoscópio, os dois com a camisa do Saulo no Seu Bairro" width="806" height="1000" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-registro.jpg" alt="Equipe do gabinete registra as demandas dos moradores em computadores e celulares" width="1000" height="649" loading="lazy"></figure>
-          </div>
-          <div class="serifa bairro__texto" id="bairro-texto"></div>
-          <div class="bairro__colunas">
-            <div>
-              <h3>O que tem em cada edição</h3>
-              <ul class="lista-simples" id="bairro-servicos"></ul>
-            </div>
-            <div>
-              <h3>Onde já esteve</h3>
-              <ul class="lista-simples" id="bairro-locais"></ul>
-            </div>
-          </div>
-          <div id="bairro-agenda"></div>
-          <div class="bairro__rodape">
-            <a class="botao botao--marinho" href="#contato" data-assunto="Quero o Saulo no Seu Bairro no meu bairro">Pedir uma edição no meu bairro</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 8b. Cartilhas (aparece quando houver alguma em dados.js) -->
     <section class="secao secao--gelo" id="cartilhas" hidden>
       <div class="wrap">
@@ -254,7 +254,7 @@
     </section>
 
     <!-- 9. Outras frentes -->
-    <section class="secao" id="frentes">
+    <section class="secao secao--pontos" id="frentes">
       <div class="wrap">
         <h2 class="titulo-largo">Outras frentes de trabalho</h2>
         <div class="frentes" id="lista-frentes"></div>
@@ -301,10 +301,10 @@
         <li><span class="contato__rotulo">Câmara Municipal de Cabedelo</span><a href="https://cmcabedelo.pb.gov.br/vereador/saulo-dantas/" target="_blank" rel="noopener">Página oficial do vereador</a></li>
       </ul>
       <ul class="rodape__links">
+        <li><a href="#no-bairro">Saulo no Seu Bairro</a></li>
         <li><a href="#saude">Saúde em Intermares</a></li>
         <li><a href="#leis">Leis aprovadas</a></li>
         <li><a href="#requerimentos">Requerimentos</a></li>
-        <li><a href="#no-bairro">Saulo no Seu Bairro</a></li>
         <li><a href="#frentes">Outras frentes</a></li>
         <li data-se-cartilhas hidden><a href="#cartilhas">Cartilhas</a></li>
       </ul>
