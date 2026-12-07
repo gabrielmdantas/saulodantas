@@ -19,11 +19,13 @@
     if (m) return `${meses[+m - 1]} ${a}`;
     return a;
   }
-  /* Link com seta. Sem endereço (ou só "#"), não mostra nada. */
-  function linkSeta(url, texto) {
+  /* Link com seta. Sem endereço (ou só "#"), não mostra nada.
+     "qual" (opcional) diz a leitores de tela e robôs a que o link se refere,
+     sem aparecer na tela: "Ver no SAPL: Lei nº 2.345/2025". */
+  function linkSeta(url, texto, qual) {
     if (!url || url === "#") return "";
     const externo = /^https?:/.test(url);
-    return `<a class="link-seta" href="${esc(url)}"${externo ? ' target="_blank" rel="noopener"' : ""}>${esc(texto)}${externo ? '<span class="visualmente-oculto"> (abre em nova aba)</span>' : ""}</a>`;
+    return `<a class="link-seta" href="${esc(url)}"${externo ? ' target="_blank" rel="noopener"' : ""}>${esc(texto)}${qual ? `<span class="visualmente-oculto">: ${esc(qual)}</span>` : ""}${externo ? '<span class="visualmente-oculto"> (abre em nova aba)</span>' : ""}</a>`;
   }
   const whatsDe = (S) => ((S.contato && S.contato.whatsapp) || "").replace(/\D/g, "");
   const formatarFone = (n) => { const m = n.match(/^55(\d{2})(\d{4,5})(\d{4})$/); return m ? `(${m[1]}) ${m[2]}-${m[3]}` : n; };
@@ -48,7 +50,7 @@
         <div class="pedido__lado">
           ${etapasHTML(r.etapa)}
           <p class="pedido__nota">${esc(r.nota)}</p>
-          ${linkSeta(r.link, "Ver no SAPL")}
+          ${linkSeta(r.link, "Ver no SAPL", r.numero || r.assunto)}
         </div>
       </li>`).join("") : `<li class="vazio">Nenhum pedido encontrado. Tente outro bairro ou assunto, ou escolha "Todos".</li>`;
   }
@@ -109,7 +111,7 @@
       ${e.data ? `<time class="linha__data" datetime="${esc(e.data)}">${data(e.data)}</time>` : ""}
       <h3>${esc(e.titulo)}</h3>
       <p>${esc(e.texto)}</p>
-      ${linkSeta(e.link, "Ver documento")}
+      ${linkSeta(e.link, "Ver documento", e.titulo)}
     </li>`).join("");
 
     /* Leis */
@@ -132,7 +134,7 @@
       <span class="lei__numero">${esc(numero)}</span>
       <span class="lei__titulo">${esc(p.titulo)}</span>
       <span class="lei__origem">${esc(partes.join(". "))}</span>
-      ${linkSeta(p.link, "Ver no SAPL")}
+      ${linkSeta(p.link, "Ver no SAPL", p.lei ? (/^lei/i.test(p.lei) ? p.lei : "Lei " + p.lei) : (p.numero || p.titulo))}
     </li>`;
     }).join("");
 

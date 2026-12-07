@@ -50,7 +50,10 @@
   /* Formulário de demanda: monta a mensagem e abre o WhatsApp do gabinete */
   const whats = M.whatsDe(S);
   const form = $("#form-demanda");
+  /* O botão vem desativado no HTML: sem este script, enviar o formulário
+     poria nome, bairro e pedido no endereço da página. */
   if (whats) {
+    form.querySelector("[type=submit]").disabled = false;
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const f = new FormData(form);
