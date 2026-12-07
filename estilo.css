@@ -476,3 +476,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .galeria__item:nth-child(4) { grid-column: 1 / -1; }
   .galeria__item:nth-child(4) img { aspect-ratio: 16 / 10; }
 }
+
+/* <picture> não altera o layout: a foto se comporta como antes */
+picture { display: contents; }

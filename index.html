@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Saulo Dantas, vereador de Cabedelo (PB) | Site oficial</title>
-  <meta name="description" content="Site oficial de Saulo Dantas (Saulo Gabriel Monteiro Dantas), vereador de Cabedelo (PB) pelo Solidariedade, mandato 2025–2028. Leis aprovadas, requerimentos, o Saulo no Seu Bairro e contato do gabinete.">
+  <meta name="description" content="Saulo Dantas, vereador de Cabedelo (PB) pelo Solidariedade. Leis aprovadas, pedidos à Prefeitura, o Saulo no Seu Bairro e contato do gabinete.">
   <meta name="theme-color" content="#0A1672">
   <meta name="author" content="Saulo Dantas">
   <link rel="me" href="https://www.instagram.com/saulodantaspb">
@@ -20,11 +20,11 @@
         "alternateName": ["Saulo Gabriel Monteiro Dantas", "Vereador Saulo Dantas"],
         "url": "https://gabrielmdantas.github.io/saulodantas/",
         "image": "https://gabrielmdantas.github.io/saulodantas/img/saulo-camara.jpg",
-        "description": "Vereador de Cabedelo (PB) pelo Solidariedade, eleito em 2024 para o mandato 2025–2028. Advogado formado pela UFPB e pós-graduado em Direito Ambiental pela FGV. Criador do programa Saulo no Seu Bairro.",
+        "description": "Vereador de Cabedelo (PB) pelo Solidariedade, eleito em 2024 para o mandato 2025–2028. Foi secretário adjunto de Cultura e de Transporte de Cabedelo e secretário de Meio Ambiente de Cabedelo de janeiro a junho de 2026. Advogado formado pela UFPB e pós-graduado em Direito Ambiental pela FGV. Criador do programa Saulo no Seu Bairro.",
         "birthDate": "1999-09-07",
         "jobTitle": "Vereador de Cabedelo",
         "hasOccupation": [{"@type": "Occupation", "name": "Vereador"}, {"@type": "Occupation", "name": "Advogado"}],
-        "worksFor": {"@type": "GovernmentOrganization", "name": "Câmara Municipal de Cabedelo", "url": "https://cmcabedelo.pb.gov.br/"},
+        "worksFor": {"@type": "GovernmentOrganization", "@id": "https://cmcabedelo.pb.gov.br/#camara", "name": "Câmara Municipal de Cabedelo", "url": "https://cmcabedelo.pb.gov.br/"},
         "memberOf": {"@type": "PoliticalParty", "name": "Solidariedade"},
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Federal da Paraíba"}, {"@type": "CollegeOrUniversity", "name": "Fundação Getúlio Vargas"}],
         "homeLocation": {"@type": "Place", "name": "Cabedelo, Paraíba, Brasil"},
@@ -40,6 +40,7 @@
         "url": "https://gabrielmdantas.github.io/saulodantas/",
         "name": "Saulo Dantas, vereador de Cabedelo",
         "inLanguage": "pt-BR",
+        "publisher": {"@id": "https://gabrielmdantas.github.io/saulodantas/#saulo"},
         "about": {"@id": "https://gabrielmdantas.github.io/saulodantas/#saulo"}
       }
     ]
@@ -91,14 +92,14 @@
     <!-- 1. Abertura -->
     <section class="hero" id="inicio">
       <figure class="hero__foto">
-        <img src="img/saulo-camara.jpg" alt="Saulo Dantas sentado em sua bancada no plenário, de terno azul, sorrindo" width="994" height="1500" fetchpriority="high">
+        <picture><source srcset="img/saulo-camara.webp" type="image/webp"><img src="img/saulo-camara.jpg" alt="Saulo Dantas sentado em sua bancada no plenário, de terno azul, sorrindo" width="994" height="1500" fetchpriority="high"></picture>
       </figure>
       <div class="wrap hero__conteudo">
         <div class="hero__texto">
-          <p class="hero__quem">Saulo Dantas <span>Vereador de Cabedelo, <span data-campo="partido">Solidariedade</span></span></p>
+          <p class="hero__quem">Saulo Dantas <span>Vereador de Cabedelo, <span data-campo="partido"><!--g:partido-->Solidariedade<!--/g:partido--></span></span></p>
           <h1><span>Perto de você.</span> <span>Por toda Cabedelo.</span></h1>
-          <p class="hero__frase" data-campo="frase"></p>
-          <p class="hero__fato" id="hero-fato"></p>
+          <p class="hero__frase" data-campo="frase"><!--g:frase-->Eu vou até o seu bairro, transformo o seu pedido em proposta na Câmara e cobro até sair a resposta.<!--/g:frase--></p>
+          <p class="hero__fato" id="hero-fato"><!--g:hero-fato-->Vereador mais atuante e produtivo de Cabedelo em 2025, segundo levantamento do SAPL.<!--/g:hero-fato--></p>
           <div class="hero__acoes">
             <a class="botao botao--laranja" href="#contato">Enviar uma demanda</a>
             <a class="botao botao--branco" href="#leis">Ver as leis aprovadas</a>
@@ -110,24 +111,40 @@
     <!-- 1b. Provas -->
     <section class="provas" aria-label="O mandato em números">
       <div class="wrap">
-        <ul class="provas__lista" id="provas"></ul>
-        <p class="provas__nota" id="provas-nota"></p>
+        <ul class="provas__lista" id="provas"><!--g:provas-->
+    <li>
+      <span class="provas__numero">1º</span>
+      <span class="provas__texto">lugar no ranking de atuação parlamentar de Cabedelo em 2025</span>
+      <a class="link-seta" href="https://politicadaparaiba.com.br/2025/12/03/saulo-dantas-e-o-vereador-mais-atuante-de-cabedelo-em-2025-aponta-sapl/" target="_blank" rel="noopener">Ver a reportagem<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li>
+    <li>
+      <span class="provas__numero">161</span>
+      <span class="provas__texto">proposições em 2025, o maior número entre os vereadores da cidade</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/pesquisar-materia?ano=2025&amp;autoria__autor=68" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li>
+    <li>
+      <span class="provas__numero">53</span>
+      <span class="provas__texto">projetos do mandato que já viraram lei</span>
+      <a class="link-seta" href="#leis">Ver as leis</a>
+    </li>
+    <li>
+      <span class="provas__numero">400+</span>
+      <span class="provas__texto">atendimentos realizados pelo Saulo no Seu Bairro</span>
+      <a class="link-seta" href="#no-bairro">Ver detalhes</a>
+    </li><!--/g:provas--></ul>
+        <p class="provas__nota" id="provas-nota"><!--g:provas-nota-->Ranking publicado em 03/12/2025 com dados do SAPL de fevereiro a outubro: produção legislativa, presença (28 de 29 sessões), participação na Ordem do Dia e no Tema Livre. As 161 proposições são a contagem do ano inteiro de 2025 no SAPL, com projetos de lei e requerimentos, incluindo coautorias.<!--/g:provas-nota--></p>
       </div>
     </section>
 
     <!-- 2. Quem sou eu -->
     <section class="conheca" id="conheca">
       <figure class="conheca__foto" aria-hidden="true">
-        <img src="img/saulo-comunidade.jpg" alt="" width="978" height="1300" loading="lazy">
+        <picture><source srcset="img/saulo-comunidade.webp" type="image/webp"><img src="img/saulo-comunidade.jpg" alt="" width="978" height="1300" loading="lazy"></picture>
       </figure>
       <div class="wrap conheca__grade">
         <h2 class="conheca__titulo"><span>Quem é</span> Saulo Dantas?</h2>
-        <p class="conheca__chamada" data-campo="chamadaSobre">O vereador mais jovem eleito em Cabedelo em 2024. O mais atuante e produtivo de 2025.</p>
-        <div class="conheca__texto serifa" id="sobre-texto">
-          <p>Saulo Dantas (Saulo Gabriel Monteiro Dantas) é vereador de Cabedelo (PB) pelo Solidariedade, no mandato 2025–2028. Resido em Cabedelo desde que nasci e hoje moro em Ponta de Campina. Comecei a empreender aos 18 anos. Sou advogado formado pela Universidade Federal da Paraíba (UFPB) e pós-graduado em Direito Ambiental pela Fundação Getúlio Vargas (FGV).</p>
-          <p>Antes de chegar à Câmara, trabalhei na gestão municipal nas áreas de Cultura e Transporte. Nesse período, vi de perto como uma demanda que faz parte da rotina de um bairro pode demorar a chegar a quem tem condições de resolvê-la. Foi para encurtar essa distância que entrei na política. Em 2023, realizei a primeira <strong>Ouvidoria Popular</strong> no Mercado Público de Cabedelo. Já na Câmara, essa iniciativa se tornou o <strong>Saulo no Seu Bairro</strong>, que leva o gabinete às comunidades para ouvir os moradores, encaminhar pedidos e acompanhar as respostas.</p>
-          <p>Em 2024, aos 25 anos, fui eleito o vereador mais jovem de Cabedelo. Em 2025, liderei a produção legislativa da Câmara, com <strong>161 proposições</strong>, entre projetos de lei e requerimentos, segundo o SAPL. Para mim, o trabalho continua depois que o pedido é protocolado. É preciso cobrar uma resposta e voltar ao morador para dizer o que avançou e o que ainda falta resolver.</p>
-        </div>
+        <p class="conheca__chamada" data-campo="chamadaSobre"><!--g:chamadaSobre-->O vereador mais jovem eleito em Cabedelo em 2024. O mais atuante e produtivo de 2025.<!--/g:chamadaSobre--></p>
+        <div class="conheca__texto serifa" id="sobre-texto"><!--g:sobre-texto--><p>Sou Saulo Dantas (Saulo Gabriel Monteiro Dantas), vereador de Cabedelo (PB) pelo Solidariedade, no mandato 2025–2028. Resido em Cabedelo desde que nasci e hoje moro em Ponta de Campina. Comecei a empreender aos 18 anos. Sou advogado formado pela Universidade Federal da Paraíba (UFPB) e pós-graduado em Direito Ambiental pela Fundação Getúlio Vargas (FGV).</p><p>Antes de chegar à Câmara, fui secretário adjunto de Cultura e, depois, de Transporte de Cabedelo. Nesse período, vi de perto como uma demanda que faz parte da rotina de um bairro pode demorar a chegar a quem tem condições de resolvê-la. Foi para encurtar essa distância que entrei na política. Em 2023, realizei a primeira <strong>Ouvidoria Popular</strong> no Mercado Público de Cabedelo. Já na Câmara, essa iniciativa se tornou o <strong>Saulo no Seu Bairro</strong>, que leva o gabinete às comunidades para ouvir os moradores, encaminhar pedidos e acompanhar as respostas.</p><p>Em 2024, aos 25 anos, fui eleito o vereador mais jovem de Cabedelo. Em 2025, liderei a produção legislativa da Câmara, com <strong>161 proposições</strong>, entre projetos de lei e requerimentos, segundo o SAPL. Em 2026, a convite do prefeito, me licenciei do mandato para assumir a Secretaria de Meio Ambiente de Cabedelo, de janeiro a junho, e depois voltei à Câmara. Para mim, o trabalho continua depois que o pedido é protocolado. É preciso cobrar uma resposta e voltar ao morador para dizer o que avançou e o que ainda falta resolver.</p><!--/g:sobre-texto--></div>
       </div>
     </section>
 
@@ -135,7 +152,7 @@
     <section class="secao" id="bandeiras-secao">
       <div class="wrap">
         <h2 class="titulo-largo">As cinco bandeiras do mandato</h2>
-        <ul class="bandeiras" id="bandeiras"></ul>
+        <ul class="bandeiras" id="bandeiras"><!--g:bandeiras--><li class="bandeira"><strong>Saúde perto de casa</strong><span>Unidade de saúde aberta quando o trabalhador pode ir: à noite e no fim de semana.</span></li><li class="bandeira"><strong>Saulo no Seu Bairro</strong><span>O gabinete na sua rua, com escuta, consulta, aferição de pressão e orientação jurídica.</span></li><li class="bandeira"><strong>Mobilidade, infraestrutura e segurança</strong><span>BR-230 sinalizada, transporte que passa, calçada inteira e orla segura.</span></li><li class="bandeira"><strong>Empreendedorismo, turismo e emprego</strong><span>Pequeno negócio forte e turismo gerando emprego para quem mora em Cabedelo.</span></li><li class="bandeira"><strong>Inclusão e proteção das famílias</strong><span>Acessibilidade, atenção às pessoas com deficiência e neurodivergentes, e cuidado com mães e crianças.</span></li><!--/g:bandeiras--></ul>
       </div>
     </section>
 
@@ -170,28 +187,28 @@
           <h2 class="titulo-largo">Saulo no Seu Bairro</h2>
           <p class="bairro__lead serifa">O gabinete vai até você.</p>
           <div class="bairro__numeros">
-            <p><strong id="bairro-num"></strong> <span id="bairro-num-rotulo"></span></p>
-            <p><strong id="bairro-locais-num"></strong> lugares visitados</p>
+            <p><strong id="bairro-num"><!--g:bairro-num-->Mais de 400<!--/g:bairro-num--></strong> <span id="bairro-num-rotulo"><!--g:bairro-num-rotulo-->atendimentos realizados<!--/g:bairro-num-rotulo--></span></p>
+            <p><strong id="bairro-locais-num"><!--g:bairro-locais-num-->5<!--/g:bairro-locais-num--></strong> lugares visitados</p>
             <p><strong>2023</strong> primeira Ouvidoria Popular</p>
           </div>
           <div class="galeria" aria-label="Fotos de edições do Saulo no Seu Bairro">
-            <figure class="galeria__item galeria__item--larga"><img src="img/bairro-equipe.jpg" alt="Equipe do Saulo no Seu Bairro reunida com Saulo Dantas em frente à tenda do gabinete, numa rua de terra do bairro" width="1320" height="850" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-abraco.jpg" alt="Saulo Dantas abraça uma moradora sorridente durante uma edição no bairro" width="758" height="1000" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-saude.jpg" alt="Saulo Dantas ao lado de um profissional de saúde com estetoscópio, os dois com a camisa do Saulo no Seu Bairro" width="806" height="1000" loading="lazy"></figure>
-            <figure class="galeria__item"><img src="img/bairro-registro.jpg" alt="Equipe do gabinete registra as demandas dos moradores em computadores e celulares" width="1000" height="649" loading="lazy"></figure>
+            <figure class="galeria__item galeria__item--larga"><picture><source srcset="img/bairro-equipe.webp" type="image/webp"><img src="img/bairro-equipe.jpg" alt="Equipe do Saulo no Seu Bairro reunida com Saulo Dantas em frente à tenda do gabinete, numa rua de terra do bairro" width="1320" height="850" loading="lazy"></picture></figure>
+            <figure class="galeria__item"><picture><source srcset="img/bairro-abraco.webp" type="image/webp"><img src="img/bairro-abraco.jpg" alt="Saulo Dantas abraça uma moradora sorridente durante uma edição no bairro" width="758" height="1000" loading="lazy"></picture></figure>
+            <figure class="galeria__item"><picture><source srcset="img/bairro-saude.webp" type="image/webp"><img src="img/bairro-saude.jpg" alt="Saulo Dantas ao lado de um profissional de saúde com estetoscópio, os dois com a camisa do Saulo no Seu Bairro" width="806" height="1000" loading="lazy"></picture></figure>
+            <figure class="galeria__item"><picture><source srcset="img/bairro-registro.webp" type="image/webp"><img src="img/bairro-registro.jpg" alt="Equipe do gabinete registra as demandas dos moradores em computadores e celulares" width="1000" height="649" loading="lazy"></picture></figure>
           </div>
-          <div class="serifa bairro__texto" id="bairro-texto"></div>
+          <div class="serifa bairro__texto" id="bairro-texto"><!--g:bairro-texto--><p>Começou como Ouvidoria Popular em 26 de agosto de 2023, no Mercado Público de Cabedelo, antes do mandato. A ideia era ouvir os moradores e registrar o que cada comunidade precisa.</p><p>Desde 4 de maio de 2025 virou gabinete itinerante, com o nome Saulo no Seu Bairro. A equipe recebe sugestões e reclamações, orienta os moradores e encaminha cada pedido ao órgão responsável. Depois, acompanha a resposta: o morador pode procurar o gabinete para saber o que foi feito.</p><!--/g:bairro-texto--></div>
           <div class="bairro__colunas">
             <div>
               <h3>O que tem em cada edição</h3>
-              <ul class="lista-simples" id="bairro-servicos"></ul>
+              <ul class="lista-simples" id="bairro-servicos"><!--g:bairro-servicos--><li>Registro de demandas do bairro</li><li>Consultas médicas</li><li>Aferição de pressão arterial</li><li>Teste de glicemia</li><li>Orientação jurídica</li><!--/g:bairro-servicos--></ul>
             </div>
             <div>
               <h3>Onde já esteve</h3>
-              <ul class="lista-simples" id="bairro-locais"></ul>
+              <ul class="lista-simples" id="bairro-locais"><!--g:bairro-locais--><li>Intermares</li><li>Mercado Público</li><li>Oceania VI</li><li>Jacaré</li><li>Centro</li><!--/g:bairro-locais--></ul>
             </div>
           </div>
-          <div id="bairro-agenda"></div>
+          <div id="bairro-agenda"><!--g:bairro-agenda--><!--/g:bairro-agenda--></div>
           <div class="bairro__rodape">
             <a class="botao botao--marinho" href="#contato" data-assunto="Quero o Saulo no Seu Bairro no meu bairro">Pedir uma edição no meu bairro</a>
           </div>
@@ -205,11 +222,29 @@
         <div class="moldura destaque">
           <div class="destaque__texto">
             <p class="selo selo--azul">Pedido atendido</p>
-            <h2 class="titulo-condensado" id="saude-titulo"></h2>
-            <div class="serifa" id="saude-texto"></div>
-            <p class="destaque__proximo" id="saude-proximo"></p>
+            <h2 class="titulo-condensado" id="saude-titulo"><!--g:saude-titulo-->Posto de saúde de Intermares aberto à noite e no fim de semana<!--/g:saude-titulo--></h2>
+            <div class="serifa" id="saude-texto"><!--g:saude-texto--><p>Quem trabalha o dia inteiro não consegue ir ao posto no horário comercial. Por isso, pedimos que a Unidade de Saúde da Família de Intermares funcionasse em horário estendido, com atendimento de urgência, servindo também o Poço, o Jacaré, o Recanto do Poço e a Bela Vista.</p><p>Levamos a proposta à Secretaria de Saúde. Em abril de 2025, a Prefeitura abriu a unidade à noite e nos fins de semana, pelo programa Cabe Mais Saúde.</p><!--/g:saude-texto--></div>
+            <p class="destaque__proximo" id="saude-proximo"><!--g:saude-proximo--><strong>Próximo passo.</strong> O Requerimento nº 97/2025 pede o mesmo cuidado para o Jacaré e a Oceania VI: UPA 24 horas ou atendimento ampliado na USF Oceania VI.<!--/g:saude-proximo--></p>
           </div>
-          <ol class="linha" id="saude-etapas" aria-label="Etapas do pedido"></ol>
+          <ol class="linha" id="saude-etapas" aria-label="Etapas do pedido"><!--g:saude-etapas-->
+    <li class="linha__item">
+      <time class="linha__data" datetime="2025-02-04">04/02/2025</time>
+      <h3>Pedido protocolado na Câmara</h3>
+      <p>O Requerimento nº 27/2025 pede uma unidade de pronto atendimento em Intermares.</p>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/materialegislativa/2025/10068/requer._no_027_2025_-_ver._saulo_dantas_-_implantacao_upa_intermares.pdf" target="_blank" rel="noopener">Ver documento<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li>
+    <li class="linha__item">
+      
+      <h3>Proposta levada à Secretaria de Saúde</h3>
+      <p>O mandato apresentou o projeto de horário estendido com atendimento de urgência.</p>
+      
+    </li>
+    <li class="linha__item">
+      <time class="linha__data" datetime="2025-04-09">09/04/2025</time>
+      <h3>USF de Intermares em horário ampliado</h3>
+      <p>A unidade passa a atender à noite e nos fins de semana. A do Renascer III começou dois dias antes.</p>
+      <a class="link-seta" href="https://pbnews.com.br/noticia/50595/usf-no-renascer-3-passa-a-funcionar-nos-fins-de-semana-e-em-horarios-noturnos" target="_blank" rel="noopener">Ver documento<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><!--/g:saude-etapas--></ol>
         </div>
       </div>
     </section>
@@ -218,9 +253,274 @@
     <section class="secao secao--pontos secao--sem-topo" id="leis">
       <div class="wrap wrap--estreito">
         <div class="painel">
-          <h2 class="titulo-largo titulo-largo--claro" id="leis-titulo"></h2>
-          <p class="painel__sub" id="leis-sub"></p>
-          <ul class="leis" id="lista-leis"></ul>
+          <h2 class="titulo-largo titulo-largo--claro" id="leis-titulo"><!--g:leis-titulo-->53 ideias do mandato que viraram lei<!--/g:leis-titulo--></h2>
+          <p class="painel__sub" id="leis-sub"><!--g:leis-sub-->Cada uma começou como projeto de Saulo Dantas, passou pela Câmara e hoje vale para toda Cabedelo.<!--/g:leis-sub--></p>
+          <ul class="leis" id="lista-leis"><!--g:lista-leis--><li class="lei">
+      <span class="lei__numero">Lei 2.745/2026</span>
+      <span class="lei__titulo">Campanha Permanente de Combate ao Racismo</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4366/lei_no_2.745_2026_-_ver._saulo_dantas_-_campanha_permanente_combate_ao_racismo.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.739/2026</span>
+      <span class="lei__titulo">Semana de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4350/lei_no_2.739_2026_-_ver._saulo_dantas_-_semana_incentivo_doacao_cabelos_pessoas_carentes_cancer.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.727/2026</span>
+      <span class="lei__titulo">Campanha Orla Segura para Mulheres</span>
+      <span class="lei__origem">PL 148/2026</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4338/lei_no_2.727_2026_-_ver._saulo_dantas_-_campanha_orla_segura_para_mulheres.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.722/2026</span>
+      <span class="lei__titulo">Semana da Criatividade e Inovação</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4333/lei_no_2.722_2026_-_ver._saulo_dantas_-_semana_criatividade_e_inovacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.721/2026</span>
+      <span class="lei__titulo">Campanha Permanente de Combate ao Racismo nas Escolas</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4332/lei_no_2.721_2026_-_ver._saulo_dantas_-_campanha_combate_racismo_escolas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.720/2026</span>
+      <span class="lei__titulo">Dia D de Combate à Sífilis</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4331/lei_no_2.720_2026_-_ver._saulo_dantas_-_dia_d_combate_a_sifilis.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.719/2026</span>
+      <span class="lei__titulo">Dia Municipal de Combate à Poluição dos Oceanos e Limpeza das Praias</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4330/lei_no_2.719_2026_-_ver._saulo_dantas_-_dia_combate_poluicao_oceanos_e_praias.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.714/2026</span>
+      <span class="lei__titulo">Campanha Março Vermelho</span>
+      <span class="lei__origem">PLs 14/2025 e 28/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4319/lei_no_2.714_2026_-_ver._saulo_dantas_-_campanha_marco_vermelho.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.655/2026</span>
+      <span class="lei__titulo">Campanha Maturidade Saudável 50+</span>
+      <span class="lei__origem">PL 306/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4225/lei_no_2.655_2026_-_do_ver._saulo_dantas_-_campanha_maturidade_saudavel_50.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.654/2026</span>
+      <span class="lei__titulo">Campanha de Acessibilidade e Inclusão de Pessoas com Deficiência</span>
+      <span class="lei__origem">PL 309/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4234/lei_no_2.654_2026_-_do_ver._saulo_dantas_-_campanha_acessibilidade_e_inclusao_pessoas_deficiencia.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.653/2026</span>
+      <span class="lei__titulo">Campanha do Dia Nacional da Alimentação na Escola</span>
+      <span class="lei__origem">PL 308/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4233/lei_no_2.653_2026_-_do_ver._saulo_dantas_-_campanha_dia_alimentacao_na_escola.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.648/2026</span>
+      <span class="lei__titulo">Campanha do Dia do Servidor Público</span>
+      <span class="lei__origem">PL 310/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4228/lei_no_2.648_2026_-_do_ver._saulo_dantas_-_campanha_educativa_dia_servidor_publico.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.647/2026</span>
+      <span class="lei__titulo">Campanha Leitor do Futuro</span>
+      <span class="lei__origem">PL 304/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4227/lei_no_2.647_2026_-_do_ver._saulo_dantas_-_campanha_leitor_do_futuro.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.646/2026</span>
+      <span class="lei__titulo">Campanha de Apoio às Famílias de Crianças Atípicas</span>
+      <span class="lei__origem">PL 305/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4226/lei_no_2.646_2026_-_do_ver._saulo_dantas_-_campanha_apoio_familias_criancas_atipicas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.645/2026</span>
+      <span class="lei__titulo">Campanha sobre a Qualidade da Água dos Reservatórios das Escolas e Creches</span>
+      <span class="lei__origem">PL 303/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4240/lei_no_2.645_2026_-_do_ver._saulo_dantas_-_campanha_conscientizaco_qualidade_da_agua_reservatorios_escolas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.644/2026</span>
+      <span class="lei__titulo">Campanha de Saúde Mental para Pais e Cuidadores de Pessoas com Deficiência</span>
+      <span class="lei__origem">PL 307/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4239/lei_no_2.644_2026_-_do_ver._saulo_dantas_-_campanha_saude_metal_prevencao_ao_suicidio.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.643/2026</span>
+      <span class="lei__titulo">Campanha de Promoção da Arte Urbana do Grafite</span>
+      <span class="lei__origem">PL 302/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4238/lei_no_2.643_2026_-_do_ver._saulo_dantas_-_institui_a_campanha_de_promocao_da_arte_do_grafite.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.634/2026</span>
+      <span class="lei__titulo">Campanha Permanente de Combate à Drogadição</span>
+      <span class="lei__origem">PL 262/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4216/lei_no_2.634_2026_-_do_ver._saulo_dantas_-_campanha_permanente_de_conscientizacao_e_combate_a_drogatizacao-_veto_parcial__tramitacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.618/2026</span>
+      <span class="lei__titulo">Selo Cliente Seguro</span>
+      <span class="lei__origem">PL 270/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4196/lei_no_2.618_2026_-_do_ver._saulo_dantas_-_institui_o_selo_cliente_seguro_-_veto_parcial.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.617/2026</span>
+      <span class="lei__titulo">Campanha Colo de Mãe</span>
+      <span class="lei__origem">PL 269/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4195/lei_no_2.617_2026_-_do_ver._saulo_dantas_-_institui_a_campanha_colo_de_mae_-_veto_parcial.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.609/2026</span>
+      <span class="lei__titulo">Placas informativas sobre a cobrança de couvert artístico</span>
+      <span class="lei__origem">PL 255/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4189/lei_no_2.609_2026_-_do_ver._saulo_dantas_-_obrigatoriedade_de_afixacao_de_placas_informativas_cobranca_de_couvert_artistico.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.606/2026</span>
+      <span class="lei__titulo">Paraciclos em estabelecimentos comerciais</span>
+      <span class="lei__origem">PL 209/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4186/lei_no_2.606_2026_-_do_ver._saulo_dantas_-__obrigatoriedade_de_instalacao_de_paraciclos_em_estabelecimentos_comerciais.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.603/2026</span>
+      <span class="lei__titulo">Adesivos de garantia nas bombas de combustível</span>
+      <span class="lei__origem">PL 247/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2026/4183/lei_no_2.603_2026_-_do_ver._saulo_dantas_-_obrigatoriedade_de_fixacao_de_adesivos_bombas_medidoras_de_combustiveis.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.602/2025</span>
+      <span class="lei__titulo">Semana do Turismo e Hotelaria</span>
+      <span class="lei__origem">PL 225/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4182/lei_no_2.602_2025_-_do_ver._saulo_dantas_-_institui_a_semana_municipal_do_turismo_e_hotelaria_veto_parcial_em_tramitacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.600/2025</span>
+      <span class="lei__titulo">Semana de Conscientização sobre Reciclagem</span>
+      <span class="lei__origem">PL 234/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4180/lei_no_2.600_2025-_do_ver._saulo_dantas_-_institui_a_semana_municipal_de_conscientizacao_sobre_reciclagem_veto_parcial_em_tramitacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.599/2025</span>
+      <span class="lei__titulo">Divulgação da Autorização Eletrônica de Doação de Órgãos</span>
+      <span class="lei__origem">PL 235/2025. Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4179/lei_no_2.599_2025_-_do_ver._saulo_dantas_-_divulgacao_da_autorizacao_eletronica_de_doacao_de_orgaos_veto_parcial_em_tramitacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.597/2025</span>
+      <span class="lei__titulo">Selo de Inovação e Modernização Empresarial</span>
+      <span class="lei__origem">PL 226/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4177/lei_no_2.597_2025_-_do_ver._saulo_dantas_-_institui_o_selo_de_inovacao_e_modernizacao_empresarial_no_municipio.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.596/2025</span>
+      <span class="lei__titulo">Selo Verde</span>
+      <span class="lei__origem">PL 227/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4176/lei_no_2.596_2025-_ver._saulo_dantas_-_institui_o_selo_verde.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.595/2025</span>
+      <span class="lei__titulo">Semana de Combate ao Sub-Registro Civil e Acesso à Documentação Básica</span>
+      <span class="lei__origem"></span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4175/lei_no_2.595_2025_-_do_ver._saulo_dantas_-_institui_no_calendario_oficial_de_eventos_a_semana_municipal_de_mobilizacao_e_combate_erradicacao_sub-registro_civil.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.594/2025</span>
+      <span class="lei__titulo">Campanha Gesto Não Verbal em Três Etapas, contra a violência contra a mulher</span>
+      <span class="lei__origem">PL 224/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4174/lei_no_2.594_2025_-_do_ver._saulo_dantas_-_institui_a_campanha_gesto_nao_verbal_em_tres_etapas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.592/2025</span>
+      <span class="lei__titulo">Campanha de Prevenção ao Câncer de Pele</span>
+      <span class="lei__origem">PL 248/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4172/lei_no_2.592_2025-_do_ver._saulo_dantas_-_institui_a_campanha_municipal_de_conscientizacao_e_prevencao_ao_cancer_de_pele.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.588/2025</span>
+      <span class="lei__titulo">Campanha de Capacitação em Primeiros Socorros na Orla</span>
+      <span class="lei__origem">Sancionada com veto parcial</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4142/lei_no_2.588_-_ver._saulo_dantas_-_campanha_incentivo_capacitacao_primeiros_socorros_orla_veto_parcial.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.581/2025</span>
+      <span class="lei__titulo">Dia do Influenciador Digital</span>
+      <span class="lei__origem">PL 217/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4135/lei_no_2.581_-_ver._saulo_dantas_-_dia_influenciador_digital.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.577/2025</span>
+      <span class="lei__titulo">Vagas para pessoas com fibromialgia em estacionamentos privados</span>
+      <span class="lei__origem">PL 210/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4131/lei_no_2.577_-_ver._saulo_dantas_-_reserva_vagas_pessoas_fibromialgia_estacionamentos_privados.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.567/2025</span>
+      <span class="lei__titulo">Reconhecimento do parto humanizado</span>
+      <span class="lei__origem">PL 198/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4120/lei_no_2.567_2025-_ver._saulo_dantas_-_reconhece_parto_humanizado.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.565/2025</span>
+      <span class="lei__titulo">Dia de Combate ao Abuso, à Violência e à Adultização de Crianças e Adolescentes</span>
+      <span class="lei__origem">PL 204/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4118/lei_no_2.565_2025-ver._saulo_dantas_-_dia_combate_abuso_violencia_adultizacao_criancas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.564/2025</span>
+      <span class="lei__titulo">Semana do Conselheiro Tutelar</span>
+      <span class="lei__origem">PL 199/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4117/lei_no_2.564_2025-_ver._saulo_dantas-_semana_conselheiro_tutelar.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.561/2025</span>
+      <span class="lei__titulo">Semana de Luta da População em Situação de Rua</span>
+      <span class="lei__origem">PL 147/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4110/lei_no_2.561_2025-_semana_municipal_de_luta_da_populacao_em_situacao_de_rua.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.554/2025</span>
+      <span class="lei__titulo">Igreja Matriz Sagrado Coração de Jesus como Patrimônio Histórico e Religioso</span>
+      <span class="lei__origem">PL 174/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4107/lei_no_2.554_2025-_patrimonio_historico_e_religioso_igreja_sagrado_coracao_de_jesus.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.548/2025</span>
+      <span class="lei__titulo">Campanha Cidade Limpa</span>
+      <span class="lei__origem">PL 178/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4101/lei_no_2.548_2025-_campanha_cidade_limpa.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.545/2025</span>
+      <span class="lei__titulo">Programa de Estágio-Visita Vereador Acadêmico</span>
+      <span class="lei__origem">PL 161/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4098/lei_no_2.545_2025-_programa_estagio-visita_vereador_academico.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.535/2025</span>
+      <span class="lei__titulo">Campanha sobre os Perigos do Tabagismo</span>
+      <span class="lei__origem">PL 115/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4072/lei_no_2.535_2025-_campanha_conscientizacao_perigos_tabagismo.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.531/2025</span>
+      <span class="lei__titulo">Campanha de Promoção da Economia Criativa</span>
+      <span class="lei__origem">PL 118/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4063/lei_no_2.531_2025-_campanha_promocao_economia_criativa.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.526/2025</span>
+      <span class="lei__titulo">Campanha de Incentivo ao Empreendedorismo Jovem</span>
+      <span class="lei__origem">PL 116/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4061/lei_no_2.526_2025-_campanha_incentivo_empreendedorismo_jovem.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.516/2025</span>
+      <span class="lei__titulo">Homenagem Estudante Exemplar e Professor Exemplar</span>
+      <span class="lei__origem">PL 112/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4049/lei_no_2.516_2025-_homenagem_estudante_e_professor_exemplar.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.486/2025</span>
+      <span class="lei__titulo">Dia Municipal do Direito à Alimentação</span>
+      <span class="lei__origem">PL 54/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/4015/lei_no_2.486_2025-_dia_do_direito_a_alimentacao.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.463/2025</span>
+      <span class="lei__titulo">Campanha Cultura nas Praças</span>
+      <span class="lei__origem">PL 20/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3982/lei_no_2.463_2025-_campanha_cultural_nas_pracas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.462/2025</span>
+      <span class="lei__titulo">Campanha de Divulgação dos Direitos das Gestantes, Parturientes e Puérperas</span>
+      <span class="lei__origem">PL 33/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3981/lei_no_2.462_2025-_campanha_divulgacao_direitos_gestantes_parturientes_e_puerperas.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.461/2025</span>
+      <span class="lei__titulo">Semana do Sorriso</span>
+      <span class="lei__origem">PL 32/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3980/lei_no_2.461_2025-_campanha_semana_do_sorriso.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.460/2025</span>
+      <span class="lei__titulo">Não Deixe Seu Pet no Carro</span>
+      <span class="lei__origem">PL 30/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3979/lei_no_2.460_2025-_campanha_nao_deixe_seu_pet_no_carro.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.459/2025</span>
+      <span class="lei__titulo">Alerta no Carro: Seu Filho Depende de Você</span>
+      <span class="lei__origem">PL 29/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3978/lei_no_2.459_2025-_campanha_alerta_no_carro_-_seu_filho_depende_de_voce.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.447/2025</span>
+      <span class="lei__titulo">Dia da Proclamação do Evangelho</span>
+      <span class="lei__origem">PL 19/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3965/lei_no_2.447_2025_-_dia_da_proclamacao_do_evangelho.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><li class="lei">
+      <span class="lei__numero">Lei 2.446/2025</span>
+      <span class="lei__titulo">Semana Municipal dos Aposentados</span>
+      <span class="lei__origem">PL 18/2025</span>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/normajuridica/2025/3964/lei_no_2.446_2025_-_semana_municipal_dos_aposentados.pdf" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </li><!--/g:lista-leis--></ul>
         </div>
       </div>
     </section>
@@ -231,15 +531,239 @@
         <h2 class="titulo-largo">Requerimentos e indicações</h2>
         <p class="sub serifa">Uma seleção, entre mais de 100 pedidos enviados à Prefeitura desde 2025, dos que mais mexem com o dia a dia dos bairros. Cada um mostra a etapa em que está.</p>
         <div class="ferramentas">
-          <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+          <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"><!--g:filtros--><button type="button" class="filtro" aria-pressed="true">Todos</button><button type="button" class="filtro" aria-pressed="false">Saúde</button><button type="button" class="filtro" aria-pressed="false">Infraestrutura</button><button type="button" class="filtro" aria-pressed="false">Segurança</button><button type="button" class="filtro" aria-pressed="false">Inclusão</button><button type="button" class="filtro" aria-pressed="false">Economia e turismo</button><!--/g:filtros--></div>
           <label class="busca">
             <span class="busca__rotulo">Buscar por bairro ou assunto</span>
             <input type="search" id="busca" placeholder="Ex.: Intermares, UPA, IPTU">
           </label>
         </div>
-        <p class="contagem" id="contagem" aria-live="polite"></p>
-        <ul class="pedidos" id="lista-pedidos"></ul>
-        <p class="todos-sapl"><a class="botao botao--marinho" id="todos-sapl" href="#" target="_blank" rel="noopener" hidden>Ver todos os pedidos no SAPL</a></p>
+        <p class="contagem" id="contagem" aria-live="polite"><!--g:contagem-->16 pedidos<!--/g:contagem--></p>
+        <ul class="pedidos" id="lista-pedidos"><!--g:lista-pedidos-->
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 27/2025</span><span class="pedido__tema">Saúde</span></div>
+          <h3 class="pedido__assunto">Unidade de pronto atendimento em Intermares</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Intermares, Poço, Jacaré, Recanto do Poço e Bela Vista</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 1)" role="img" aria-label="Etapa 3 de 3: Atendido">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita" aria-hidden="true">Aprovado na Câmara</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Atendido em abril de 2025: a USF de Intermares passou a funcionar à noite e nos fins de semana, com atendimento de urgência.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10068" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 97/2025</span><span class="pedido__tema">Saúde</span></div>
+          <h3 class="pedido__assunto">UPA 24 horas ou atendimento noturno na USF Oceania VI</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Oceania VI e Jacaré</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10189" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 98/2025</span><span class="pedido__tema">Saúde</span></div>
+          <h3 class="pedido__assunto">Programa Remédio em Casa: entrega de medicamentos em domicílio</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Todo o município</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10190" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 573/2025</span><span class="pedido__tema">Saúde</span></div>
+          <h3 class="pedido__assunto">Sala Lilás no Hospital Municipal para acolher mulheres vítimas de violência</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Hospital Municipal de Cabedelo</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10898" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 735/2025</span><span class="pedido__tema">Saúde</span></div>
+          <h3 class="pedido__assunto">Mutirão de neuropediatria para crianças atípicas</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Todo o município</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/11164" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 55/2025</span><span class="pedido__tema">Infraestrutura</span></div>
+          <h3 class="pedido__assunto">Pavimentação e drenagem da Rua Santa Ana</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Oceania VI</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10132" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 477/2025</span><span class="pedido__tema">Infraestrutura</span></div>
+          <h3 class="pedido__assunto">Pavimentação da Rua Apicum, acesso à Creche Municipal Tarik Anthony</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Portal do Poço</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10778" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 720/2025</span><span class="pedido__tema">Infraestrutura</span></div>
+          <h3 class="pedido__assunto">Calçamento da Rua Santa Maria Madalena</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Jacaré</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/11150" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 842/2025</span><span class="pedido__tema">Infraestrutura</span></div>
+          <h3 class="pedido__assunto">Esgotamento sanitário na Rua Duque de Caxias, na área do Villa do Porto</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Vila São João</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/11356" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 681/2026</span><span class="pedido__tema">Infraestrutura</span></div>
+          <h3 class="pedido__assunto">Drenagem e pavimentação da Rua Débora Borges Xavier</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Camalaú</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/12545" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 793/2025</span><span class="pedido__tema">Segurança</span></div>
+          <h3 class="pedido__assunto">Reforço do patrulhamento ostensivo</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Intermares</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/11230" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">IND 79/2026</span><span class="pedido__tema">Segurança</span></div>
+          <h3 class="pedido__assunto">Isenção de IPTU para policiais civis e militares que moram em Cabedelo</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Todo o município</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovada pela Câmara. Aguardando o Executivo enviar o projeto de lei.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/12636" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 259/2025</span><span class="pedido__tema">Inclusão</span></div>
+          <h3 class="pedido__assunto">Cadeiras anfíbias nos postos de salva-vidas, para pessoas com deficiência entrarem no mar</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Praias de Cabedelo</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10382" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 518/2026</span><span class="pedido__tema">Inclusão</span></div>
+          <h3 class="pedido__assunto">Protetores auriculares para crianças com autismo na rede municipal</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Escolas municipais</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/12284" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 142/2025</span><span class="pedido__tema">Economia e turismo</span></div>
+          <h3 class="pedido__assunto">Feira Móvel do Produtor percorrendo os bairros</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Bairros de Cabedelo</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/10236" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li>
+      <li class="pedido">
+        <div>
+          <div class="pedido__topo"><span class="pedido__numero">REQ 497/2026</span><span class="pedido__tema">Economia e turismo</span></div>
+          <h3 class="pedido__assunto">Restauração e conservação da Fortaleza de Santa Catarina</h3>
+          <p class="pedido__local"><strong>Onde:</strong> Fortaleza de Santa Catarina</p>
+        </div>
+        <div class="pedido__lado">
+          <div class="etapas" style="--progresso: calc((100% - 18px) * 0.5)" role="img" aria-label="Etapa 2 de 3: Aprovado na Câmara">
+      <span class="etapa etapa--feita" aria-hidden="true">Protocolado</span><span class="etapa etapa--feita etapa--atual" aria-hidden="true">Aprovado na Câmara</span><span class="etapa" aria-hidden="true">Atendido</span>
+    </div>
+          <p class="pedido__nota">Aprovado pela Câmara. Aguardando o Executivo colocar em prática.</p>
+          <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/materia/12239" target="_blank" rel="noopener">Ver no SAPL<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+        </div>
+      </li><!--/g:lista-pedidos--></ul>
+        <p class="todos-sapl"><a class="botao botao--marinho" id="todos-sapl" href="https://sapl.cabedelo.pb.leg.br/materia/pesquisar-materia?autoria__autor=68" target="_blank" rel="noopener">Ver todos os pedidos no SAPL</a></p>
       </div>
     </section>
 
@@ -248,8 +772,8 @@
       <div class="wrap">
         <h2 class="titulo-largo">Cartilhas do mandato</h2>
         <p class="sub serifa">Guias curtos e gratuitos para você conhecer seus direitos e saber onde buscar atendimento. É só baixar e compartilhar.</p>
-        <div class="filtros filtros--centro" id="filtros-cartilhas" role="group" aria-label="Filtrar cartilhas por tema"></div>
-        <ul class="cartilhas" id="lista-cartilhas"></ul>
+        <div class="filtros filtros--centro" id="filtros-cartilhas" role="group" aria-label="Filtrar cartilhas por tema"><!--g:filtros-cartilhas--><!--/g:filtros-cartilhas--></div>
+        <ul class="cartilhas" id="lista-cartilhas"><!--g:lista-cartilhas--><!--/g:lista-cartilhas--></ul>
       </div>
     </section>
 
@@ -257,21 +781,42 @@
     <section class="secao secao--pontos" id="frentes">
       <div class="wrap">
         <h2 class="titulo-largo">Outras frentes de trabalho</h2>
-        <div class="frentes" id="lista-frentes"></div>
+        <div class="frentes" id="lista-frentes"><!--g:lista-frentes-->
+    <article class="frente">
+      <p class="selo selo--azul">Implantação iniciada</p>
+      <h3>Ciclofaixa na orla de Intermares</h3>
+      <p>Em 2025, o mandato propôs uma ciclofaixa na Avenida Oceano Atlântico e mostrou em vídeo como ela funcionaria. Em novembro de 2026, registramos no local o início da implantação pela Prefeitura.</p>
+      <ul class="marcos"><li><time datetime="2025">2025</time><span>Proposta apresentada</span></li><li><time datetime="2026-11">nov. 2026</time><span>Prefeitura inicia a implantação</span></li></ul>
+      
+    </article>
+    <article class="frente">
+      <p class="selo selo--azul">Em atividade</p>
+      <h3>Frente Parlamentar de Empreendedorismo, Turismo e Desenvolvimento Econômico</h3>
+      <p>Reúne poder público, entidades e setor produtivo para discutir apoio aos pequenos negócios, ao turismo e à geração de emprego e renda. Saulo propôs a Frente e a preside.</p>
+      <ul class="marcos"><li><time datetime="2025-04-10">10/04/2025</time><span>Lançamento em sessão especial</span></li><li><time datetime="2026-10-28">28/10/2026</time><span>Nova constituição por ato da Presidência</span></li></ul>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/materialegislativa/2025/10307/requer._no_184_2025_-_ver._saulo_dantas_-_sessao_especial_frente_parlamentar.pdf" target="_blank" rel="noopener">Ver o requerimento<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </article>
+    <article class="frente">
+      <p class="selo selo--laranja">Acompanhamento</p>
+      <h3>Fiscalização das obras da BR-230</h3>
+      <p>O mandato acompanha as obras no trecho de Cabedelo e cobra do DNIT sinalização dos desvios, aviso prévio das intervenções e divulgação do cronograma.</p>
+      <ul class="marcos"><li><time datetime="2025-08-14">14/08/2025</time><span>Audiência na Câmara sobre os transtornos da obra</span></li></ul>
+      <a class="link-seta" href="https://sapl.cabedelo.pb.leg.br/media/sapl/public/materialegislativa/2025/10884/ata_da_10a_sessao_especial_-_14-08-2025.pdf" target="_blank" rel="noopener">Ver a ata da audiência<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </article><!--/g:lista-frentes--></div>
       </div>
     </section>
 
     <!-- 10. Chamada final + contato -->
     <section class="chamada" id="contato">
       <figure class="chamada__foto" aria-hidden="true">
-        <img src="img/saulo-debate.jpg" alt="" width="732" height="1300" loading="lazy">
+        <picture><source srcset="img/saulo-debate.webp" type="image/webp"><img src="img/saulo-debate.jpg" alt="" width="732" height="1300" loading="lazy"></picture>
       </figure>
       <div class="wrap chamada__grade">
         <div class="chamada__texto">
           <h2>Seu bairro precisa de algo?</h2>
           <p class="serifa">Conte o que está acontecendo e onde. O gabinete registra o pedido, encaminha ao órgão responsável e dá retorno.</p>
         </div>
-        <form class="cartao-demanda" id="form-demanda" novalidate hidden>
+        <form class="cartao-demanda" id="form-demanda" novalidate>
           <h3>Envie sua demanda</h3>
           <p>A mensagem abre no WhatsApp do gabinete, já escrita.</p>
           <label>Seu nome<input name="nome" autocomplete="name" required></label>
@@ -283,7 +828,7 @@
         <div class="cartao-demanda" id="sem-whats" hidden>
           <h3>Fale com o gabinete</h3>
           <p>Use os canais abaixo ou a página oficial do vereador na Câmara Municipal de Cabedelo.</p>
-          <a class="botao botao--marinho" id="link-camara" href="#" target="_blank" rel="noopener">Abrir a página na Câmara</a>
+          <a class="botao botao--marinho" id="link-camara" href="https://cmcabedelo.pb.gov.br/vereador/saulo-dantas/" target="_blank" rel="noopener">Abrir a página na Câmara</a>
         </div>
       </div>
     </section>
@@ -293,13 +838,9 @@
     <div class="wrap rodape__grade">
       <div>
         <img class="rodape__logo" src="img/logo-azul.png" alt="Vereador Saulo Dantas" width="640" height="323" loading="lazy">
-        <p>Vereador de Cabedelo pelo <span data-campo="partido">Solidariedade</span>. Mandato <span data-campo="mandato">2025–2028</span>.</p>
+        <p>Vereador de Cabedelo pelo <span data-campo="partido"><!--g:partido-->Solidariedade<!--/g:partido--></span>. Mandato <span data-campo="mandato"><!--g:mandato-->2025–2028<!--/g:mandato--></span>.</p>
       </div>
-      <ul class="rodape__contatos" id="contato-lista">
-        <li><span class="contato__rotulo">Instagram</span><a href="https://www.instagram.com/saulodantaspb" target="_blank" rel="noopener">@saulodantaspb</a></li>
-        <li><span class="contato__rotulo">Facebook</span><a href="https://www.facebook.com/saulodantaspb" target="_blank" rel="noopener">Página no Facebook</a></li>
-        <li><span class="contato__rotulo">Câmara Municipal de Cabedelo</span><a href="https://cmcabedelo.pb.gov.br/vereador/saulo-dantas/" target="_blank" rel="noopener">Página oficial do vereador</a></li>
-      </ul>
+      <ul class="rodape__contatos" id="contato-lista"><!--g:contato-lista--><li><span class="contato__rotulo">WhatsApp do gabinete</span><a href="https://wa.me/5583993527602" target="_blank" rel="noopener">(83) 99352-7602</a></li><li><span class="contato__rotulo">Instagram</span><a href="https://www.instagram.com/saulodantaspb" target="_blank" rel="noopener">@saulodantaspb</a></li><li><span class="contato__rotulo">Facebook</span><a href="https://www.facebook.com/saulodantaspb" target="_blank" rel="noopener">Página no Facebook</a></li><li><span class="contato__rotulo">Câmara Municipal de Cabedelo</span><a href="https://cmcabedelo.pb.gov.br/vereador/saulo-dantas/" target="_blank" rel="noopener">Página oficial do vereador</a></li><!--/g:contato-lista--></ul>
       <ul class="rodape__links">
         <li><a href="#no-bairro">Saulo no Seu Bairro</a></li>
         <li><a href="#saude">Saúde em Intermares</a></li>
@@ -310,14 +851,15 @@
       </ul>
     </div>
     <div class="wrap rodape__fim">
-      <p>Números de projetos e requerimentos conferidos no SAPL da Câmara Municipal de Cabedelo. Atualizado em <span id="atualizado"></span>.</p>
+      <p>Números de projetos e requerimentos conferidos no SAPL da Câmara Municipal de Cabedelo. Atualizado em <span id="atualizado"><!--g:atualizado-->07/12/2026<!--/g:atualizado--></span>.</p>
     </div>
   </footer>
 
   <a class="barra-acao" href="#contato">Enviar uma demanda</a>
 
-  <noscript><p class="sem-js">Para ver as leis, requerimentos e contatos, ative o JavaScript do navegador.</p></noscript>
+  <noscript><p class="sem-js">Os filtros, a busca e o formulário de demanda precisam do JavaScript ativado no navegador.</p></noscript>
   <script src="dados.js"></script>
+  <script src="montar.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
