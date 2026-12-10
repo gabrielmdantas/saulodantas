@@ -56,6 +56,15 @@ Object.entries(estado.links).forEach(([id, url]) => {
   pagina = pagina.replace(re, (_, a, b) => a + ctx.MONTAR.esc(url) + b);
 });
 
+/* 4b. Dados estruturados das perguntas frequentes (FAQPage), com as mesmas perguntas da página */
+{
+  const canonico = (pagina.match(/<link rel="canonical" href="([^"]+)"/) || [])[1] || "";
+  const re = /(<script type="application\/ld\+json" id="jsonld-faq">)[\s\S]*?(<\/script>)/;
+  if (!re.test(pagina)) throw new Error('Falta <script type="application/ld+json" id="jsonld-faq"> no index.html');
+  const json = ctx.MONTAR.faqJsonLd(S, canonico).replace(/\n/g, "\n  ");
+  pagina = pagina.replace(re, (_, a, b) => a + "\n  " + json + "\n  " + b);
+}
+
 /* 5. Grava o index.html e o sitemap.xml */
 if (pagina !== original) fs.writeFileSync(arq("index.html"), pagina);
 let sitemapMudou = false;

@@ -479,3 +479,21 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* <picture> não altera o layout: a foto se comporta como antes */
 picture { display: contents; }
+
+/* ---------- Perguntas frequentes ---------- */
+.faq { margin-top: 32px; border-top: 3px solid var(--marinho); }
+.faq__item { border-bottom: 1px solid var(--linha); }
+.faq__pergunta {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 56px; padding: 18px 4px; cursor: pointer; list-style: none;
+}
+.faq__pergunta::-webkit-details-marker { display: none; }
+.faq__pergunta h3 { font-weight: 900; font-stretch: 72%; text-transform: uppercase; font-size: 1.35rem; line-height: 1.1; color: var(--marinho); margin: 0; }
+.faq__pergunta::after {
+  content: ""; flex: none; width: 12px; height: 12px; margin-right: 6px;
+  border-right: 3px solid var(--laranja-vivo); border-bottom: 3px solid var(--laranja-vivo);
+  transform: rotate(45deg) translateY(-3px); transition: transform .2s ease;
+}
+.faq__item[open] > .faq__pergunta::after { transform: rotate(-135deg) translateY(-3px); }
+.faq__pergunta:hover h3 { color: var(--laranja); }
+.faq__resposta { font-family: var(--serifa); font-size: 1.1rem; color: var(--tinta); max-width: 62ch; margin: 0 0 22px; padding: 0 4px; }

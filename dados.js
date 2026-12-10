@@ -186,6 +186,17 @@ const SITE = {
   cartilhas: [
   ],
 
+  /* ---------- Perguntas frequentes ----------
+     Aparecem antes do formulário de demanda e também viram dados estruturados (FAQPage)
+     para o Google, gerados pelo gerar.js. Edite aqui e rode node gerar.js.  */
+  perguntas: [
+    { pergunta: "Quem é Saulo Dantas?", resposta: "Saulo Gabriel Monteiro Dantas é vereador de Cabedelo (PB) pelo Solidariedade, no mandato 2025–2028. É advogado formado pela UFPB, pós-graduado em Direito Ambiental pela FGV e empreendedor. Foi eleito em 2024, aos 25 anos, o vereador mais jovem de Cabedelo." },
+    { pergunta: "Quais cargos Saulo Dantas já ocupou?", resposta: "Foi secretário adjunto de Cultura e, depois, de Transporte de Cabedelo. De janeiro a junho de 2026, licenciou-se do mandato para ser secretário de Meio Ambiente de Cabedelo e depois voltou à Câmara." },
+    { pergunta: "Saulo Dantas foi candidato nas eleições de 2026?", resposta: "Não. O vereador Saulo Dantas, de Cabedelo, não disputou nenhuma eleição em 2026. O Saulo Dantas que concorreu a deputado federal pelo PT em 2026 é outra pessoa." },
+    { pergunta: "O que é o Saulo no Seu Bairro?", resposta: "É o gabinete do vereador funcionando dentro das comunidades de Cabedelo, com escuta e registro de demandas, atendimento de saúde e orientação jurídica. O programa se chamava Gabinete Itinerante e já fez mais de 400 atendimentos." },
+    { pergunta: "Como enviar um pedido ao gabinete?", resposta: "Pelo formulário \"Seu bairro precisa de algo?\" neste site ou pelo WhatsApp do gabinete. Cada pedido é acompanhado até a resposta." }
+  ],
+
   /* ---------- Outras frentes de trabalho ---------- */
   frentes: [
     {

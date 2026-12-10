@@ -181,6 +181,13 @@
     if (C.paginaCamara) itens.push(["Câmara Municipal de Cabedelo", `<a href="${esc(C.paginaCamara)}" target="_blank" rel="noopener">Página oficial do vereador</a>`]);
     html["contato-lista"] = itens.map(([r, v]) => `<li><span class="contato__rotulo">${r}</span>${v}</li>`).join("");
 
+    /* Perguntas frequentes (cada uma abre e fecha; o texto já fica no HTML) */
+    html["faq-lista"] = (S.perguntas || []).map((q, i) => `
+    <details class="faq__item"${i === 0 ? " open" : ""}>
+      <summary class="faq__pergunta"><h3>${esc(q.pergunta)}</h3></summary>
+      <p class="faq__resposta">${esc(q.resposta)}</p>
+    </details>`).join("");
+
     /* Campos de texto simples (data-campo) */
     const texto = {};
     ["nome", "cargo", "partido", "mandato", "frase", "chamadaSobre"].forEach((k) => { texto[k] = esc(S[k] ?? ""); });
@@ -196,5 +203,21 @@
     return { html, texto, estado };
   }
 
-  raiz.MONTAR = { montar, pedidos, contagem, filtros, cartilhas, temasRequerimentos, temasCartilhas, whatsDe, data, esc };
+  /* JSON-LD FAQPage com as mesmas perguntas e respostas (gravado pelo gerar.js) */
+  function faqJsonLd(S, enderecoSite) {
+    const dados = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": enderecoSite + "#perguntas",
+      "mainEntity": (S.perguntas || []).map((q) => ({
+        "@type": "Question",
+        "name": q.pergunta,
+        "acceptedAnswer": { "@type": "Answer", "text": q.resposta }
+      }))
+    };
+    /* "<" vira < para o texto nunca fechar a tag <script> por engano */
+    return JSON.stringify(dados, null, 2).replace(/</g, "\\u003c");
+  }
+
+  raiz.MONTAR = { montar, faqJsonLd, pedidos, contagem, filtros, cartilhas, temasRequerimentos, temasCartilhas, whatsDe, data, esc };
 })(typeof window !== "undefined" ? window : globalThis);
